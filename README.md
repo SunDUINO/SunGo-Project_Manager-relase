@@ -1,6 +1,3 @@
-<img width="919" height="364" alt="splash_2 29 0_EN" src="https://github.com/user-attachments/assets/7f31b6fb-e4dc-4059-b51e-d804ec29547d" />
-
-
 # 🚀 SunGo Project Manager
 
 ### 🌐 Language / Język
