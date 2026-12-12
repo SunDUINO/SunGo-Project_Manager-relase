@@ -5,7 +5,14 @@
 
 ---
 
-## [2.30.0] - unreleased
+## [2.30.1] - 12.12.2026
+
+### Fixed / Poprawiono -- SunGo Terminal
+
+- **[EN]** **SunGo Terminal** no longer gets stuck on a terminal that VS Code restored with an old PowerShell path (for example after PowerShell 7 moved from `C:\Program Files\PowerShell\7` to the Microsoft Store package). When the restored terminal has exited or its shell no longer exists, SunGo closes it and opens a new one with `pwsh`.
+- **[PL]** **SunGo Terminal** nie zatrzymuje się już na terminalu, który VS Code przywrócił ze starą ścieżką PowerShella (np. po przeniesieniu PowerShell 7 z `C:\Program Files\PowerShell\7` do pakietu ze Sklepu Microsoft). Gdy przywrócony terminal się zakończył albo jego powłoki już nie ma, SunGo go zamyka i otwiera nowy z `pwsh`.
+
+## [2.30.0] - 05.12.2026
 
 ### Added / Dodano -- SunGO MacroPAD II
 
