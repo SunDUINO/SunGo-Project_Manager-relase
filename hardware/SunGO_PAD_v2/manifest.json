@@ -2,8 +2,9 @@
   "SunGo_Macro_Pad_II": {
     "version": "7.2.0",
     "url": "https://raw.githubusercontent.com/SunDUINO/SunGo-Project_Manager-relase/main/hardware/SunGO_PAD_v2/SunGO_MacroPAD_II_v7.2.0.uf2",
-    "sha256": "36ca611903f73be59263705f805f4200f1c17c7c398c0b455cacfecca7b2d194",
+    "sha256": "8549900440c4318bcf5e3d59a5403c281d969a905530b12b4335deb6054fd55a",
     "changelog": "New function - switch set from MacroPAD",
     "min_plugin_version": "2.30.0"
   }
 }
+
